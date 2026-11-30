@@ -1,6 +1,6 @@
 // All site content lives here. Edit this file to update the site.
 export const profile = {
-  name: 'Heather Dunlop',
+  name: 'Matthew Dunlop',
   title: 'Software Engineer',
   tagline:
     'Software engineer with 4+ years of Python experience on risk applications, now building frontends in React.',
@@ -10,7 +10,7 @@ export const profile = {
     linkedin: 'https://www.linkedin.com/in/hdunlop310/',
     email: 'hdunlop310@gmail.com',
   },
-  cvUrl: '/Heather-Dunlop-CV.pdf',
+  cvUrl: '/Matthew-Dunlop-CV.pdf',
 }
 
 export const experience = [

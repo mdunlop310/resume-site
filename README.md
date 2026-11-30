@@ -1,4 +1,4 @@
-# Heather Dunlop | Resume Site
+# Matthew Dunlop | Resume Site
 
 Personal resume and portfolio site, built with React, Vite and React Router.
 
